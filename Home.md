@@ -3,7 +3,7 @@ Welcome to the ai_learning wiki!
 AI前置知识:
 概率论:[概率论](https://github.com/WangYuBo/ai_ps)
 凸优化:[凸优化项目](https://github.com/WangYuBo/ai_co/issues/1)
-线性代数:[线代](https://github.com/WangYuBo/ai_co/issues/1)
+线性代数:[线代](https://github.com/WangYuBo/ai_m/issues/1)
 
 
 * AI知识框架:
