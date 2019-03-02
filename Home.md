@@ -4,7 +4,7 @@ Welcome to the ai_learning wiki!
 1. Ubuntu16.04 + python2.7 + opencv :[Ubuntu16.04下安装opencv](https://www.cnblogs.com/arkenstone/p/6490017.html)
 2. [安装conda](https://blog.csdn.net/woainishifu/article/details/74978647)
 [ubuntu里查找软件安装位置:](https://blog.csdn.net/Micheal_J/article/details/7386623)
-3. [科学上网方法](https://blog.huihut.com/2017/08/25/LinuxInstallConfigShadowsocksClient/)
+3. [科学上网方法](https://blog.huihut.com/2017/08/25/LinuxInstallConfigShadowsocksClient/) :注意:让ss ubuntu客户端开机启动,需要在 启动 添加 sslocal -c /etc/shadowsocks/config.json
 4. [让终端走代理的方法](https://blog.fazero.me/2015/09/15/%E8%AE%A9%E7%BB%88%E7%AB%AF%E8%B5%B0%E4%BB%A3%E7%90%86%E7%9A%84%E5%87%A0%E7%A7%8D%E6%96%B9%E6%B3%95/)
 
 AI前置知识:
