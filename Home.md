@@ -7,6 +7,7 @@ Welcome to the ai_learning wiki!
 3. [科学上网方法](https://blog.huihut.com/2017/08/25/LinuxInstallConfigShadowsocksClient/) :注意:让ss ubuntu客户端开机启动,需要在 启动 添加 sslocal -c /etc/shadowsocks/config.json
 4. [让终端走代理的方法](https://blog.fazero.me/2015/09/15/%E8%AE%A9%E7%BB%88%E7%AB%AF%E8%B5%B0%E4%BB%A3%E7%90%86%E7%9A%84%E5%87%A0%E7%A7%8D%E6%96%B9%E6%B3%95/)  /etc/environment socks_proxy="socks://127.0.0.1:1080/"
 5. [ubuntu16安装python3失败怎么办?](https://stackoverflow.com/questions/27022373/python3-importerror-no-module-named-ctypes-when-using-value-from-module-mul)
+6. [ubuntu16 python3 安装opencv4.0.1](https://www.jianshu.com/p/2975af275871)
 
 AI前置知识:
 [概率论](https://github.com/WangYuBo/ai_ps)
