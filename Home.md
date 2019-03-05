@@ -15,7 +15,7 @@ Welcome to the ai_learning wiki!
 6. [ubuntu16 python3 复杂方法 安装opencv4.0.1](https://www.jianshu.com/p/2975af275871)
 7. [Ubuntu16 conda 简单安装opencv](https://blog.csdn.net/wds2435629591/article/details/78694463)
 8. [pycharm中配置已装好的opencv](https://blog.csdn.net/PythonKing/article/details/88173886)
-
+9. [Ubuntu16.0.4安装teamviwer](https://www.cnblogs.com/wmr95/p/7574615.html)
 总结:[新手如和在ubuntu中安装opencv?](https://github.com/WangYuBo/ai_learning/wiki/newbee-how-to-install-opencv-on-ubuntu16)
 
 AI前置知识:
