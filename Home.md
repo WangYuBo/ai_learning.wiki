@@ -16,7 +16,7 @@ Welcome to the ai_learning wiki!
 7. [Ubuntu16 conda 简单安装opencv](https://blog.csdn.net/wds2435629591/article/details/78694463)
 8. [pycharm中配置已装好的opencv](https://blog.csdn.net/PythonKing/article/details/88173886)
 
-总结:[新手如和在ubuntu中安装opencv?]()
+总结:[新手如和在ubuntu中安装opencv?](https://github.com/WangYuBo/ai_learning/wiki/newbee-how-to-install-opencv-on-ubuntu16)
 
 AI前置知识:
 [概率论](https://github.com/WangYuBo/ai_ps)
