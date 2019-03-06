@@ -18,6 +18,8 @@ Welcome to the ai_learning wiki!
 9. [Ubuntu16.0.4安装teamviwer](https://www.cnblogs.com/wmr95/p/7574615.html)
 总结:[新手如和在ubuntu中安装opencv?](https://github.com/WangYuBo/ai_learning/wiki/newbee-how-to-install-opencv-on-ubuntu16)
 
+10. [pycharm更新后没有写入权限](https://blog.csdn.net/qq_26667901/article/details/79103608)
+
 AI前置知识:
 [概率论](https://github.com/WangYuBo/ai_ps)
 
