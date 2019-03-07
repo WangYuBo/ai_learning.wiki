@@ -32,6 +32,8 @@ AI前置知识:
 
 - 我所走的AI工程师,知识进阶地图:
 
+- 我的cv学习问题清单:
+
 
 - 面试相关:
 - 面试官看重什么:[程序员面试,什么最重要?](https://www.cnblogs.com/weidagang2046/articles/on-interview.html#3222077)
