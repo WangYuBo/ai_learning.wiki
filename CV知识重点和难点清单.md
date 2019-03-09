@@ -30,7 +30,7 @@ CV重点难点掌握情况:
 - [ ] 最小包围矩形及D-P多边形描述方法;
 
 5. 图像特征提取
-- [ ] Hough 变换基本思想;及实现
+- [ ] Hough 变换基本思想;及opencv实现; 参考[Hough变换原理](https://blog.csdn.net/autocyz/article/details/42649187)
 - [ ] 角点的直观意义;
 - [ ] Harris角点检测的基本思想;(重点)参考:[Harris角点基本原理](https://blog.csdn.net/lwzkiller/article/details/54633670)
 - [ ]  简述SIFT原理(重点是尺度空间和方向直方图原理)
