@@ -37,7 +37,7 @@ CV重点难点掌握情况:
 5. 图像特征提取
 - [ ] Hough 变换基本思想;及opencv实现; 参考[Hough变换原理](https://blog.csdn.net/autocyz/article/details/42649187)
 - [ ] 角点的直观意义;
-- [ ] Harris角点检测的基本思想;(重点)参考:[Harris角点基本原理](https://blog.csdn.net/lwzkiller/article/details/54633670)
+- [ ] Harris角点检测的基本思想;(重点)参考:[Harris角点基本原理及实现](http://www.bubuko.com/infodetail-2498014.html)
 - [ ]  简述SIFT原理(重点是尺度空间和方向直方图原理)
 - [ ] 掌握图像的尺度空间思想;(重点)
 - [ ] 简述ORB算子原理(重点是FAST和BRIEF)
