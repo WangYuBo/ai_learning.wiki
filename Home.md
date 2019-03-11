@@ -1,6 +1,6 @@
 Welcome to the ai_learning wiki!
 
-软件安装与环境配置:
+# 那些年掉过的坑--软件安装与环境配置篇:
 1. Ubuntu16.04 + python2.7 + opencv :[Ubuntu16.04下安装opencv](https://www.cnblogs.com/arkenstone/p/6490017.html)
 2. [安装conda](https://blog.csdn.net/woainishifu/article/details/74978647)
 [ubuntu里查找软件安装位置:](https://blog.csdn.net/Micheal_J/article/details/7386623)
@@ -20,7 +20,9 @@ Welcome to the ai_learning wiki!
 
 10. [pycharm更新后没有写入权限](https://blog.csdn.net/qq_26667901/article/details/79103608)
 
-AI前置知识:
+
+# AI前置知识:
+
 [概率论](https://github.com/WangYuBo/ai_ps)
 
 [凸优化项目](https://github.com/WangYuBo/ai_co/issues/1)
@@ -28,13 +30,13 @@ AI前置知识:
 [线代](https://github.com/WangYuBo/ai_m/issues/1)
 
 
-* AI知识框架:
+# AI知识框架:
 
-- 我所走的AI工程师,知识进阶地图:
+# 我所走的AI工程师,知识进阶地图:
 
-- 我的cv学习问题清单:
+# 我的cv学习问题清单:
     1. 大津算法原理是什么?
  
 
-- 面试相关:
+# 面试相关:
     - 面试官看重什么:[程序员面试,什么最重要?](https://www.cnblogs.com/weidagang2046/articles/on-interview.html#3222077)
