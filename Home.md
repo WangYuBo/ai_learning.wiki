@@ -20,6 +20,7 @@ a. 让ss ubuntu客户端开机启动,需要在 启动 添加 sslocal -c /etc/sha
 
 10. [pycharm更新后没有写入权限](https://blog.csdn.net/qq_26667901/article/details/79103608)
 11. [通过ss访问google scholar 被提示访问太频繁](https://blog.csdn.net/qq_29303759/article/details/83825311)
+12. [如何设置ubuntu 开机启动程序脚本，并授予sudo权限？](https://blog.csdn.net/hpu11/article/details/71525066) [如何设置开机启动？](http://www.mryu.top/os/231.html)
 
 ## 那些年掉过的坑--我的cv学习问题清单:
   1. 大津算法原理是什么?
