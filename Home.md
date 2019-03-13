@@ -19,6 +19,7 @@ a. 让ss ubuntu客户端开机启动,需要在 启动 添加 sslocal -c /etc/sha
 总结:[新手如和在ubuntu中安装opencv?](https://github.com/WangYuBo/ai_learning/wiki/newbee-how-to-install-opencv-on-ubuntu16)
 
 10. [pycharm更新后没有写入权限](https://blog.csdn.net/qq_26667901/article/details/79103608)
+11. [通过ss访问google scholar 被提示访问太频繁](https://blog.csdn.net/qq_29303759/article/details/83825311)
 
 ## 那些年掉过的坑--我的cv学习问题清单:
   1. 大津算法原理是什么?
