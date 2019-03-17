@@ -23,7 +23,7 @@ a. 让ss ubuntu客户端开机启动,需要在 启动 添加 sslocal -c /etc/sha
 12. [如何设置ubuntu 开机启动程序脚本，并授予sudo权限？](https://blog.csdn.net/hpu11/article/details/71525066) [如何设置开机启动？](http://www.mryu.top/os/231.html)
 
 ## 那些年掉过的坑--我的cv学习问题清单:
-  1. 大津算法原理是什么?
+[cv学习问题清单]()
 
 ## AI前置知识:
 
@@ -36,10 +36,17 @@ a. 让ss ubuntu客户端开机启动,需要在 启动 添加 sslocal -c /etc/sha
 
 ## AI知识框架:
 
-## 我所走的AI工程师,知识进阶地图:
 
+## 计算视觉AI工程师,知识&技能进阶地图:
 
- 
+## CV_Engineer必读(from csdn)：
+[Stanford Vision Lab]( http://vision.stanford.edu)
+[CS 131 Computer Vision: Foundations and Applications](http://vision.stanford.edu/teaching/cs131_fall1617/index.html)
+[CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu)
+[CS231A: Computer Vision, From 3D Reconstruction to Recognition](http://web.stanford.edu/class/cs231a/)
+[Computer Vision: A Modern Approach](http://cmuems.com/excap/readings/forsyth-ponce-computer-vision-a-modern-approach.pdf)
+[Computer Vision: Algorithms and Applications](http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf)
+[Computer Vision: Models, Learning, and Inference](http://www.computervisionmodels.com/)
 
 ## 面试相关:
 - 面试官看重什么: [程序员面试,什么最重要?](https://www.cnblogs.com/weidagang2046/articles/on-interview.html#3222077)
