@@ -4,6 +4,7 @@ Welcome to the ai_learning wiki!
 1. [Ubuntu16.04 + python2.7 + opencv3.2 ](https://www.cnblogs.com/arkenstone/p/6490017.html)
 
 2. [Ubunut16 + pip3 +python3 + opencv4 + virtualenv ](https://blog.csdn.net/wgshun616/article/details/83383538)
+3. [ubuntu16.04 从源码安装opencv4.0 支持anaconda3.5](https://blog.csdn.net/luteresa/article/details/79916064)
 
 2. [安装conda](https://blog.csdn.net/woainishifu/article/details/74978647)
 
