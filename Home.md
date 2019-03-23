@@ -7,6 +7,7 @@ Welcome to the ai_learning wiki!
 3. [ubuntu16.04 从源码安装opencv4.0 支持anaconda3.5](https://blog.csdn.net/luteresa/article/details/79916064)
 
 2. [安装conda](https://blog.csdn.net/woainishifu/article/details/74978647)
+1. [conda环境增删改查](https://www.jianshu.com/p/d2e15200ee9b)
 
 4. [ubuntu里查找软件安装位置:](https://blog.csdn.net/Micheal_J/article/details/7386623)
 3. [科学上网方法](https://blog.huihut.com/2017/08/25/LinuxInstallConfigShadowsocksClient/) 
