@@ -1,6 +1,7 @@
 Welcome to the ai_learning wiki!
 
 ## 那些年掉过的坑--软件安装与环境配置篇:
+1. [opencv官方安装指南](https://docs.opencv.org/3.4.5/d7/d9f/tutorial_linux_install.html)
 1. [Ubuntu16.04 + python2.7 + opencv3.2 ](https://www.cnblogs.com/arkenstone/p/6490017.html)
 
 2. [Ubunut16 + pip3 +python3 + opencv4 + virtualenv ](https://blog.csdn.net/wgshun616/article/details/83383538)
