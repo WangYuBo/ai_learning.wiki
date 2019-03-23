@@ -1,12 +1,13 @@
 Welcome to the ai_learning wiki!
 
 ## 那些年掉过的坑--软件安装与环境配置篇:
-1. Ubuntu16.04 + python2.7 + opencv :[Ubuntu16.04下安装opencv](https://www.cnblogs.com/arkenstone/p/6490017.html)
-[Ubunut16 + pip3 +python3 + opencv4 + virtualenv ](https://blog.csdn.net/wgshun616/article/details/83383538)
+1. [Ubuntu16.04 + python2.7 + opencv3.2 ](https://www.cnblogs.com/arkenstone/p/6490017.html)
+
+2. [Ubunut16 + pip3 +python3 + opencv4 + virtualenv ](https://blog.csdn.net/wgshun616/article/details/83383538)
 
 2. [安装conda](https://blog.csdn.net/woainishifu/article/details/74978647)
 
-[ubuntu里查找软件安装位置:](https://blog.csdn.net/Micheal_J/article/details/7386623)
+4. [ubuntu里查找软件安装位置:](https://blog.csdn.net/Micheal_J/article/details/7386623)
 3. [科学上网方法](https://blog.huihut.com/2017/08/25/LinuxInstallConfigShadowsocksClient/) 
 > 注意： 
 a. 让ss ubuntu客户端开机启动,需要在 启动 添加 sslocal -c /etc/shadowsocks/config.json
