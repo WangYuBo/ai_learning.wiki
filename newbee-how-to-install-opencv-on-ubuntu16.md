@@ -11,3 +11,6 @@ opencv是一个跨平台的计算机视觉库.以BSD许可证授权发行，可�
 
 为什么不直接用python3安装呢? 
 conda 是 Anaconda 下用于包管理和环境管理的命令行工具，是 pip 和 vitualenv 的组合。安装成功后 conda 会默认加入到环境变量中，因此可直接在命令行窗口运行.conda它提供的命令就几个，非常简单。我们可以利用 conda 的虚拟环境管理功能在 Python2 和 Python3 之间自由切换.
+
+方法二：
+直接使用pip 安装opencv，见[安装opencv-python](https://pypi.org/project/opencv-python/)，注意安装的是pip install opencv-contrib-python 版本。此时和Ubuntu内默认Python关联。
