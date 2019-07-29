@@ -34,12 +34,14 @@ a. 让ss ubuntu客户端开机启动,需要在 启动 添加 sslocal -c /etc/sha
 
 ## AI前置知识:
 
+
 [概率论](https://github.com/WangYuBo/ai_ps)
 
 [凸优化](https://github.com/WangYuBo/ai_co/issues/1)
 
 [线性代数](https://github.com/WangYuBo/ai_m/issues/1)
 
+[Python面试题目](https://github.com/lengyue1024/BAT_interviews/blob/master/Python%E9%9D%A2%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.md)
 
 ## AI知识框架:
 [AI知识框架](https://github.com/WangYuBo/ai_learning/data/%EF%BC%A1I%E5%AD%A6%E4%B9%A0%E6%A1%86%E6%9E%B6.pdf)
