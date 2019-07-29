@@ -30,7 +30,7 @@ a. 让ss ubuntu客户端开机启动,需要在 启动 添加 sslocal -c /etc/sha
 12. [如何设置ubuntu 开机启动程序脚本，并授予sudo权限？](https://blog.csdn.net/hpu11/article/details/71525066) [如何设置开机启动？](http://www.mryu.top/os/231.html)
 
 ## 那些年掉过的坑--我的cv学习问题清单:
-[cv学习问题清单]()
+[cv学习问题清单](https://github.com/WangYuBo/ai_learning/wiki/problem_list)
 
 ## AI前置知识:
 
