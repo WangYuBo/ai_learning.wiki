@@ -43,6 +43,11 @@ CV重点难点掌握情况:
 - [ ] 简述ORB算子原理(重点是FAST和BRIEF)
 
 6. 背景建模
-- [ ] 混合高斯模型背景建模原理及实现思想;  参考[混合高斯模型背景建模](https://blog.csdn.net/jinshengtao/article/details/26278725)  (重点)
+- [ ] 掌握混合高斯模型背景建模原理及实现思想;  参考[混合高斯模型背景建模](https://blog.csdn.net/jinshengtao/article/details/26278725)  (重点)
 
-- [] 
+- [ ] 掌握混合高斯模型概念和参数迭代步骤；
+
+- [ ] 掌握光流基本原理及Lucas-Kanade方法；
+- [ ] 掌握通过OpenCV实现基于混合高斯背景模型的运动估计及特征光流计算； 
+- [ ] 了解几类常用的OpenCV编程辅助工具；
+
