@@ -57,6 +57,8 @@ a. 让ss ubuntu客户端开机启动,需要在 启动 添加 sslocal -c /etc/sha
 
 [CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu)
 
+[CS231-Github-视频和Slides](https://github.com/WangYuBo/computer-vision)
+
 [CS231A: Computer Vision, From 3D Reconstruction to Recognition](http://web.stanford.edu/class/cs231a/)
 
 [Computer Vision: A Modern Approach](http://cmuems.com/excap/readings/forsyth-ponce-computer-vision-a-modern-approach.pdf)
