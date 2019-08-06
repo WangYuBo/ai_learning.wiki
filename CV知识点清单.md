@@ -1,4 +1,16 @@
+前置知识点清单：
+
+[概率统计](https://github.com/WangYuBo/ai_ps/blob/master/README.md)
+[凸优化](https://github.com/WangYuBo/ai_co/blob/master/README.md)
+(线性代数)[https://github.com/WangYuBo/ai_m/blob/master/README.md]
+
+编程：
+[python](https://legacy.gitbook.com/book/flyouting/learn-python-the-hard-way-cn/details)
+[机器学习](https://github.com/WangYuBo/ai_learning/wiki/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%9F%A5%E8%AF%86%E7%82%B9%E6%B8%85%E5%8D%95)
+[深度学习](https://github.com/WangYuBo/ai_learning/wiki/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%9F%A5%E8%AF%86%E7%82%B9%E6%B8%85%E5%8D%95)
+
 CV重点难点掌握情况:
+
 0. 图像照明系统
 - [ ] 光通量及常用
 - [ ] 辐照度及常用举例
