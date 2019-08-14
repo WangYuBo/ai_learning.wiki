@@ -1,4 +1,4 @@
-## CV&AI学习问题清单
+## CV问题清单
 
 1.
 - [ ] 大津算法原理是什么？
@@ -17,7 +17,11 @@
 
 4. pycharm 附加显示文档；
 
+## ML 问题清单
+[OneHotEncoder 与LabelEncoder 异同](https://www.cnblogs.com/king-lps/p/7846414.html)
+
 面试题目：
+
 1.训练决策树时的参数是什么？
 
 2.在决策树的节点处分割的标准是什么？
