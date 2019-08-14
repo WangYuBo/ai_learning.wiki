@@ -1,1 +1,0 @@
-[OneHotEncoder 与LabelEncoder 异同](https://www.cnblogs.com/king-lps/p/7846414.html)
