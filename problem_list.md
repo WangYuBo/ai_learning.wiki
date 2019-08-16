@@ -18,9 +18,10 @@
 4. pycharm 附加显示文档；
 
 ## ML 问题清单
-[OneHotEncoder 与LabelEncoder 异同](https://www.cnblogs.com/king-lps/p/7846414.html)
+1. [OneHotEncoder 与LabelEncoder 异同](https://www.cnblogs.com/king-lps/p/7846414.html)
+2. [线性回归如何解决多重特征共线性的问题?](https://blog.csdn.net/xo3ylAF9kGs/article/details/78623269)
 
-面试题目：
+## 面试题目：
 
 1.训练决策树时的参数是什么？
 
