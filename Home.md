@@ -1,27 +1,19 @@
-欢迎一起编辑，增加CV相关～
+### AI知识框架
+[AI知识框架](https://github.com/WangYuBo/ai_learning/data/%EF%BC%A1I%E5%AD%A6%E4%B9%A0%E6%A1%86%E6%9E%B6.pdf)
 
-### 那些年掉过的坑--我的cv学习问题清单:
-[cv学习问题清单](https://github.com/WangYuBo/ai_learning/wiki/problem_list)
+### CV工程师知识＆技能进阶地图
+(https://github.com/WangYuBo/ai_learning/blob/master/data/cv_engineer_knowlege_map.png)
 
-### AI前置知识:
-
-
+### CV前置知识
 [概率论](https://github.com/WangYuBo/ai_ps)
 
 [凸优化](https://github.com/WangYuBo/ai_co/issues/1)
 
 [线性代数](https://github.com/WangYuBo/ai_m/issues/1)
 
-[Python面试题目](https://github.com/lengyue1024/BAT_interviews/blob/master/Python%E9%9D%A2%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.md)
+Python编程
 
-### AI知识框架:
-[AI知识框架](https://github.com/WangYuBo/ai_learning/data/%EF%BC%A1I%E5%AD%A6%E4%B9%A0%E6%A1%86%E6%9E%B6.pdf)
-
-### 计算视觉AI工程师,知识&技能进阶地图:
-[计算视觉工程师必备知识图谱](https://github.com/WangYuBo/ai_learning/blob/master/data/cv_engineer_knowlege_map.png)
-
-### CV_Engineer必读(from csdn)：
-
+### CV经典课程
 [Stanford Vision Lab]( http://vision.stanford.edu)
 
 [CS 131 Computer Vision: Foundations and Applications](http://vision.stanford.edu/teaching/cs131_fall1617/index.html)
@@ -32,9 +24,13 @@
 
 [CS231A: Computer Vision, From 3D Reconstruction to Recognition](http://web.stanford.edu/class/cs231a/)
 
+### CV必读书籍清单：
 [Computer Vision: A Modern Approach](http://cmuems.com/excap/readings/forsyth-ponce-computer-vision-a-modern-approach.pdf)
 
 [Computer Vision: Algorithms and Applications](http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf)
 
 [Computer Vision: Models, Learning, and Inference](http://www.computervisionmodels.com/)
 
+
+### CV学习问题清单： 
+[cv学习问题清单](https://github.com/WangYuBo/ai_learning/wiki/problem_list)
