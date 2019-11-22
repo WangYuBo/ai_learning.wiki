@@ -9,7 +9,7 @@
 ## 知识点清单
 - [ML](https://github.com/WangYuBo/ai_learning/wiki/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%9F%A5%E8%AF%86%E7%82%B9%E6%B8%85%E5%8D%95)
 - [DL](https://github.com/WangYuBo/ai_learning/wiki/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%9F%A5%E8%AF%86%E7%82%B9%E6%B8%85%E5%8D%95)
-- [https://github.com/WangYuBo/ai_learning/wiki/CV%E7%9F%A5%E8%AF%86%E7%82%B9%E6%B8%85%E5%8D%95](https://github.com/WangYuBo/ai_learning/wiki/CV%E7%9F%A5%E8%AF%86%E7%82%B9%E6%B8%85%E5%8D%95)
+- [CV](https://github.com/WangYuBo/ai_learning/wiki/CV%E7%9F%A5%E8%AF%86%E7%82%B9%E6%B8%85%E5%8D%95)
 
 ## [面试相关](https://github.com/WangYuBo/ai_learning/wiki/CV%E9%9D%A2%E8%AF%95%E7%9B%B8%E5%85%B3)
 
