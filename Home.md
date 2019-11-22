@@ -1,9 +1,9 @@
 欢迎一起编辑，增加CV相关～
 
-## 那些年掉过的坑--我的cv学习问题清单:
+### 那些年掉过的坑--我的cv学习问题清单:
 [cv学习问题清单](https://github.com/WangYuBo/ai_learning/wiki/problem_list)
 
-## AI前置知识:
+### AI前置知识:
 
 
 [概率论](https://github.com/WangYuBo/ai_ps)
@@ -14,13 +14,13 @@
 
 [Python面试题目](https://github.com/lengyue1024/BAT_interviews/blob/master/Python%E9%9D%A2%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.md)
 
-## AI知识框架:
+### AI知识框架:
 [AI知识框架](https://github.com/WangYuBo/ai_learning/data/%EF%BC%A1I%E5%AD%A6%E4%B9%A0%E6%A1%86%E6%9E%B6.pdf)
 
-## 计算视觉AI工程师,知识&技能进阶地图:
+### 计算视觉AI工程师,知识&技能进阶地图:
 [计算视觉工程师必备知识图谱](https://github.com/WangYuBo/ai_learning/blob/master/data/cv_engineer_knowlege_map.png)
 
-## CV_Engineer必读(from csdn)：
+### CV_Engineer必读(from csdn)：
 
 [Stanford Vision Lab]( http://vision.stanford.edu)
 
