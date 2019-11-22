@@ -1,8 +1,8 @@
 ### AI知识框架
 [AI知识框架](https://github.com/WangYuBo/ai_learning/data/%EF%BC%A1I%E5%AD%A6%E4%B9%A0%E6%A1%86%E6%9E%B6.pdf)
 
-### CV工程师知识＆技能进阶地图
-(https://github.com/WangYuBo/ai_learning/blob/master/data/cv_engineer_knowlege_map.png)
+### CV工程师技能进阶地图
+[CV工程师技能进阶地图](https://github.com/WangYuBo/ai_learning/blob/master/data/cv_engineer_knowlege_map.png)
 
 ### CV前置知识
 [概率论](https://github.com/WangYuBo/ai_ps)
